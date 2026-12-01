@@ -1,33 +1,31 @@
-<svg width="844" height="762" viewBox="0 0 844 762" fill="none" xmlns="http://www.w3.org/2000/svg">
-<g filter="url(#filter0_di_1_10533)">
-<ellipse cx="421.612" cy="332.656" rx="373.509" ry="332.656" fill="url(#paint0_linear_1_10533)"/>
-<mask id="stroke0_1_10533" fill="white">
-<path d="M795.121 332.656C795.121 516.377 627.895 665.312 421.612 665.312C215.329 665.312 48.1035 516.377 48.1035 332.656C48.1035 148.935 215.329 0 421.612 0C627.895 0 795.121 148.935 795.121 332.656Z"/>
-</mask>
-<ellipse cx="421.612" cy="332.656" rx="373.509" ry="332.656" stroke-width="24.0517" stroke="#7EDBF7" mask="url(#stroke0_1_10533)"/>
+<svg width="146" height="146" viewBox="0 0 146 146" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_di_38_102)">
+<circle cx="73" cy="69" r="58.004" fill="url(#paint0_linear_38_102)" stroke-width="1.99192" stroke="#7EDBF7"/>
 </g>
-<path d="M256.288 106.039C181.941 128.662 179.104 184.5 179.104 184.5" stroke-width="8.23421" stroke-linecap="round" stroke="white"/>
-<path d="M255.973 99C171.005 123.886 171.604 184.5 171.604 184.5" stroke-width="8.23421" stroke-linecap="round" stroke="#7EDBF7"/>
-<path d="M422.104 476.812C437.326 476.812 449.666 464.472 449.666 449.25C449.666 434.028 437.326 421.688 422.104 421.688C406.881 421.688 394.541 434.028 394.541 449.25C394.541 464.472 406.881 476.812 422.104 476.812Z" fill="black"/>
-<path d="M422.09 384.935V364.723C422.09 346.348 433.115 331.648 447.815 322.46C468.027 311.435 480.89 289.385 477.215 265.498C473.54 243.448 455.165 225.073 433.115 221.398C403.715 215.885 377.99 232.423 370.64 256.31" stroke-width="36.75" stroke-linecap="round" stroke="black"/>
+<path d="M77.0444 21.3061C40.6821 24.7757 28.5867 53.2177 28.5867 53.2177" stroke-width="3.56442" stroke-linecap="round" stroke="white"/>
+<path d="M75.9432 19.4929C39.3326 21.8724 26.9998 51.2858 26.9998 51.2858" stroke-width="3.56442" stroke-linecap="round" stroke="#7EDBF7"/>
+<path d="M25.7053 59.7587C25.6716 57.99 26.3613 57.621 26.3613 57.621" stroke-width="3.56442" stroke-linecap="round" stroke="white"/>
+<path d="M24.3303 59.1376C24.2966 57.3689 24.9863 56.9999 24.9863 56.9999" stroke-width="3.56442" stroke-linecap="round" stroke="#7EDBF7"/>
+<path d="M63.9997 110.5C82.5 105.5 102.5 96.5 114.5 74.0002C126.499 51.5003 127.5 82.5001 120.5 94.5001C113.5 106.5 104 114 88.4997 120C72.9994 126 45.4994 115.5 63.9997 110.5Z" fill="#6EC4DD" fill-opacity="0.28"/>
+<path d="M64.0055 82.016C63.6855 82.016 63.3975 81.92 63.1415 81.728C62.9495 81.472 62.8535 81.184 62.8535 80.864V78.56C62.8535 76.128 63.3335 74.048 64.2935 72.32C65.2535 70.528 66.4055 69.088 67.7495 68C69.0935 66.848 70.8535 65.536 73.0295 64.064C75.4615 62.528 77.2215 61.184 78.3095 60.032C79.4615 58.88 80.0375 57.504 80.0375 55.904C80.0375 54.176 79.3655 52.832 78.0215 51.872C76.6775 50.848 74.8855 50.336 72.6455 50.336C70.2135 50.336 68.2615 50.912 66.7895 52.064C65.3815 53.152 64.6775 54.592 64.6775 56.384V57.44C64.6775 58.144 64.2935 58.496 63.5255 58.496L49.8935 57.92C49.5735 57.92 49.2855 57.792 49.0295 57.536C48.8375 57.28 48.7415 56.992 48.7415 56.672V56.384C48.7415 52.352 49.7655 48.8 51.8135 45.728C53.8615 42.592 56.7095 40.16 60.3575 38.432C64.0695 36.704 68.2935 35.84 73.0295 35.84C77.7015 35.84 81.7655 36.64 85.2215 38.24C88.7415 39.84 91.4295 42.112 93.2855 45.056C95.2055 47.936 96.1655 51.296 96.1655 55.136C96.1655 58.016 95.6535 60.48 94.6295 62.528C93.6055 64.512 92.3575 66.144 90.8855 67.424C89.4775 68.704 87.6535 70.08 85.4135 71.552C83.1735 73.024 81.5095 74.336 80.4215 75.488C79.3335 76.576 78.7895 77.92 78.7895 79.52V80.864C78.7895 81.184 78.6615 81.472 78.4055 81.728C78.2135 81.92 77.9575 82.016 77.6375 82.016H64.0055ZM70.2455 104.384C67.8775 104.384 65.8935 103.616 64.2935 102.08C62.7575 100.48 61.9895 98.464 61.9895 96.032C61.9895 93.536 62.7575 91.52 64.2935 89.984C65.8295 88.448 67.8135 87.68 70.2455 87.68C72.6775 87.68 74.6615 88.448 76.1975 89.984C77.7975 91.52 78.5975 93.536 78.5975 96.032C78.5975 98.4 77.7975 100.384 76.1975 101.984C74.6615 103.584 72.6775 104.384 70.2455 104.384Z" fill="#0D3B89"/>
 <defs>
-<filter id="filter0_di_1_10533" x="0.000141144" y="0" width="843.224" height="761.519" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<filter id="filter0_di_38_102" x="6.03231" y="10" width="133.935" height="133.935" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
 <feFlood flood-opacity="0" result="BackgroundImageFix"/>
 <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
-<feOffset dy="48.1034"/>
-<feGaussianBlur stdDeviation="24.0517"/>
+<feOffset dy="7.96769"/>
+<feGaussianBlur stdDeviation="3.98384"/>
 <feComposite in2="hardAlpha" operator="out"/>
 <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0.319624 0 0 0 0 0.684908 0 0 0 0.25 0"/>
-<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_10533"/>
-<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_10533" result="shape"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_38_102"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_38_102" result="shape"/>
 <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
-<feOffset dy="48.1034"/>
-<feGaussianBlur stdDeviation="24.0517"/>
+<feOffset dy="7.96769"/>
+<feGaussianBlur stdDeviation="3.98384"/>
 <feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
 <feColorMatrix type="matrix" values="0 0 0 0 0.471871 0 0 0 0 0.775756 0 0 0 0 0.829383 0 0 0 1 0"/>
-<feBlend mode="normal" in2="shape" result="effect2_innerShadow_1_10533"/>
+<feBlend mode="normal" in2="shape" result="effect2_innerShadow_38_102"/>
 </filter>
-<linearGradient id="paint0_linear_1_10533" x1="149.052" y1="162.063" x2="679.963" y2="577.402" gradientUnits="userSpaceOnUse">
+<linearGradient id="paint0_linear_38_102" x1="29.9459" y1="38.7436" x2="120.954" y2="102.154" gradientUnits="userSpaceOnUse">
 <stop stop-color="#CDF8FF"/>
 <stop offset="0.442308" stop-color="#E0FAFF"/>
 <stop offset="0.9999" stop-color="white"/>
