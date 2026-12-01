@@ -86,11 +86,14 @@ function vendKort(kort) {
         `${fundnePar} af ${antalPar} par`;
 
       // Beskeder når hele spillet er gennemført
-      if (fundnePar === antalPar) {
-        besked.textContent = "Du fandt alle fiskene!";
-      } else {
-        besked.textContent = "Du fandt to ens!";
-      }
+     if (fundnePar === antalPar) {
+    besked.textContent = "Du fandt alle fiskene!";
+    kortene.forEach(kort => {
+        kort.classList.add("kort_vundet");
+    });
+} else {
+    besked.textContent = "Du fandt to ens!";
+}
 
       // Barnet må vælge igen.
       låst = false;
@@ -148,10 +151,10 @@ function startSpil() {
   tæller.textContent = `0 af ${antalPar} par`;
 
   // Luk alle kort, og fjern markeringen af par.
-  kortene.forEach(kort => {
-    kort.classList.remove("vendt", "fundet");
+kortene.forEach(kort => {
+    kort.classList.remove("vendt", "fundet", "kort_vundet");
     kort.setAttribute("aria-label", "Vend kort");
-  });
+});
 
   /*
     Bland kortene ved at bytte pladser i listen.
@@ -172,6 +175,8 @@ function startSpil() {
   kortene.forEach(kort => {
     spilleplade.append(kort);
   });
+
+  kort.classList.remove("vendt", "fundet", "kort_vundet");
 }
 
 

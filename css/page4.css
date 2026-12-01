@@ -72,6 +72,8 @@ body.ocean {
     z-index: 9999;
 }
 
+
+
 .Match_fisken_text {
     position: absolute;
     top: 5%;
@@ -347,14 +349,29 @@ button {
 /* Antal par fundet */
 
 #antal-par {
-  margin: 18px 0 12px;
+    padding: 12px 24px;
+    border: 3px solid #b5f5ff;
+    border-radius: 50px;
 
-  font-size: clamp(22px, 2.2vw, 32px);
-  font-weight: 700;
+    background: linear-gradient(
+        #edfdff,
+        #b6f0fa 55%,
+        #71d8ed
+    );
+
+    color: #0D3B89;
+    font-family: 'Barlow', sans-serif;
+    font-weight: 900;
+    text-transform: uppercase;
+    font-size: 28px;
+    
+    position: absolute;
+    top: 79%;
+    right: 20%;
 }
 
 #spil-igen {
-  padding: 12px 40px;
+  padding: 12px 24px;
 
   border: 3px solid #b5f5ff;
   border-radius: 50px;
@@ -371,9 +388,16 @@ button {
 
   font-size: clamp(22px, 2.5vw, 34px);
   font-weight: 700;
-  color: #000;
-
+  color: #0D3B89;
+  font-family: 'Barlow', sans-serif;
+  font-weight: 800;
+  text-transform: uppercase;
   cursor: pointer;
+
+  position: absolute;
+  top: 79%;
+  right: 40%;
+  
 }
 
 .vendespil {
@@ -429,3 +453,20 @@ button {
   max-width: min(900px, 105vh);
   margin: auto;
 }
+
+.kort_vundet {
+    animation: kort_vundet 0.6s ease-in-out 2;
+}
+
+@keyframes kort_vundet {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.12);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
