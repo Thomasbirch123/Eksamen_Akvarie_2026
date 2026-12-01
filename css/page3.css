@@ -86,6 +86,21 @@ body.ocean {
     font-weight: bold;
 }
 
+.fiske_udtale {
+    font-size: 28px;
+    font-weight: 300;
+    margin-left: 0px;
+    color: white;
+    position: relative;
+    top: -3%;
+    right: 0%;
+    text-align: left;
+    width: 100%;
+    font-family: Barlow, sans-serif;
+    font-style: italic;
+
+}
+
 .tang_julie2 {
     position: absolute;
     bottom: 0;
