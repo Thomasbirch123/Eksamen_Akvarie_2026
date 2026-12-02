@@ -109,6 +109,10 @@ body.ocean {
     background: transparent;
 }
 
+button:disabled {
+    opacity: 0.4;
+}
+
 .tang_julie2 {
     position: absolute;
     bottom: 0;
