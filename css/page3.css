@@ -46,8 +46,6 @@ body.ocean {
 
     border-top: 1px solid #bf7f5d;
     border-radius: 50% 50% 0 0;
-
-    animation: test1 10s ease-in-out infinite alternate;
 }
 
 /*forreste sandbund*/
@@ -63,9 +61,8 @@ body.ocean {
 
     border-top: 1px solid #bf7f5d;
     border-radius: 50% 50% 0 0;
-
-    animation: test2 8s ease-in-out infinite alternate;  
 }
+
 
 
 .button_back {
