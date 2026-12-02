@@ -28,4 +28,10 @@ window.addEventListener("pagehide", function () {
     }
 });
 
+function startLYD() {
+    nemoLyd.play();
+}
 
+function pauseLYD() {
+    nemoLyd.pause();
+}

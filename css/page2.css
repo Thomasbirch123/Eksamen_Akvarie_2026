@@ -90,6 +90,8 @@ body.ocean {
     right: 35%;
     scale: 1; /* Juster størrelsen efter behov */
     z-index: 9999;
+    border: none;
+    background: transparent;
 }
 
 .button_unmute {
@@ -98,6 +100,8 @@ body.ocean {
     right: 45%;
     scale: 1; /* Juster størrelsen efter behov */
     z-index: 9999;
+    border: none;
+    background: transparent;
 }
 
 

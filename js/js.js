@@ -34,8 +34,15 @@ window.addEventListener("pagehide", function () {
     }
 });
 
+// pause og start til knapperne // 
 
+function startLYD() {
+    nemoLyd.play();
+}
 
+function pauseLYD() {
+    nemoLyd.pause();
+}
 
 
 

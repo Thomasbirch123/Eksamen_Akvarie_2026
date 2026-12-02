@@ -67,7 +67,35 @@ body.ocean {
     animation: test2 8s ease-in-out infinite alternate;  
 }
 
+/* knapper */
 
+.button_back {
+    position: absolute;
+    top: 80%;
+    right: 55%;
+    scale: 1; /* Juster størrelsen efter behov */
+    z-index: 9999;
+}
+
+.button_mute {
+    position: absolute;
+    top: 80.5%;
+    right: 35%;
+    scale: 1; /* Juster størrelsen efter behov */
+    z-index: 9999;
+    border: none;
+    background: transparent;
+}
+
+.button_unmute {
+    position: absolute;
+    top: 81%;
+    right: 45%;
+    scale: 1; /* Juster størrelsen efter behov */
+    z-index: 9999;
+    border: none;
+    background: transparent;
+}
 
 /* Fiskens placering */
 .fish1 {

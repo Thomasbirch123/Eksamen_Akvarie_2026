@@ -2,8 +2,8 @@ const fisk = [
     {
         id: 1,
         navn: "Turbo-snegl",
-        udtale:"Tur-bo-snegl",
-        image:"billeder/turbosnegl_boble.svg",
+        udtale: "Tur-bo-snegl",
+        image: "billeder/turbosnegl_boble.svg",
         tekst: "Hej! Jeg er en turbo-snegl. <br> Jeg er brun, grå og grøn med en stribet spiralskal og en blød krop. <br> Jeg bliver 3–7 cm stor. <br> Min livret er alger, og jeg bor på sten i det varme hav. <br> Jeg kan ikke svømme, men kravler langsomt rundt! ㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
         lyd: "Lyd/turbolyd.mp3"
     },
@@ -64,6 +64,8 @@ const fisk = [
 ];
 
     function showFish(fishId) {
+
+    pauseFishAudio(); // pauser lyden fra den gamle boks så de ikke overlapper //
     let factsContainer = document.getElementById("fishfacts");
 
     let valgtFisk = fisk[fishId - 1];
