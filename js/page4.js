@@ -175,8 +175,6 @@ kortene.forEach(kort => {
   kortene.forEach(kort => {
     spilleplade.append(kort);
   });
-
-  kort.classList.remove("vendt", "fundet", "kort_vundet");
 }
 
 
