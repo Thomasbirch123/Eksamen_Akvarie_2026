@@ -62,12 +62,49 @@ body.ocean {
     border-radius: 50% 50% 0 0;
 }
 
+.fishbygge {
+    position: absolute;
+    top: 40%;
+    left: 45%;
+    scale: 0.7;
+    transform: translate(-50%, -50%) scaleX(-1);
+    z-index: 999;
+}
+
+.velkommen {
+    position: absolute;
+    top: 5%;
+    left: 19%;
+    scale: 1;
+    z-index: 999;
+}
+
 .button_back {
     position: absolute;
     top: 80%;
+    right: 55%;
+    scale: 1; /* Juster størrelsen efter behov */
+    z-index: 9999;
+}
+
+.button_mute {
+    position: absolute;
+    top: 80.5%;
+    right: 35%;
+    scale: 1; /* Juster størrelsen efter behov */
+    z-index: 9999;
+    border: none;
+    background: transparent;
+}
+
+.button_unmute {
+    position: absolute;
+    top: 81%;
     right: 45%;
     scale: 1; /* Juster størrelsen efter behov */
     z-index: 9999;
+    border: none;
+    background: transparent;
 }
 
 .tang_julie2 {

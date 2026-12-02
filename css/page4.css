@@ -220,14 +220,6 @@ body.ocean {
    
 }
 
-.vendespil.svg {
-    position: absolute;
-    top: 2%;
-    left: 19%;
-    scale: 1;
-    z-index: 999;
-}
-
 .besked_skjult {
     position: absolute;
     width: 1px;
