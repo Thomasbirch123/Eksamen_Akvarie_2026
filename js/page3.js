@@ -3,7 +3,7 @@ const fisk = [
         id: 1,
         navn: "Turbo-snegl",
         udtale: "Tur-bo-snegl",
-        image: "billeder/turbosnegl_boble.svg",
+        image: "Billeder/turbosnegl_boble.svg",
         tekst: "Hej! Jeg er en turbo-snegl. <br> Jeg er brun, grå og grøn med en stribet spiralskal og en blød krop. <br> Jeg bliver 3–7 cm stor. <br> Min livret er alger, og jeg bor på sten i det varme hav. <br> Jeg kan ikke svømme, men kravler langsomt rundt! ㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
         lyd: "Lyd/turbolyd.mp3"
     },
@@ -12,7 +12,7 @@ const fisk = [
         id: 2,
         navn: "Kanariegylte",
         udtale:"Ka-na-rie-gyl-te",
-        image:"billeder/kanariegylte_boble.svg",
+        image:"Billeder/kanariegylte_boble.svg",
         tekst: "Hej! Jeg er en kanariegylte. <br> Jeg er gul med små mørke pletter og har en lang, slank krop. <br> Jeg kan blive 12 cm lang. <br> Min livret er små krebsdyr og orme. <br> Jeg bor ved koralrev i Det Indiske Ocean og Stillehavet og elsker at svømme og gemme mig i sandet!",
         lyd: "Lyd/gyltelyd.mp3"
     },
@@ -21,7 +21,7 @@ const fisk = [
         id: 3,
         navn: "Sohal-kirurg",
         udtale:"So-hal-ki-rurg",
-        image:"billeder/sohalkirurg_boble.svg",
+        image:"Billeder/sohalkirurg_boble.svg",
         tekst: "Hej! Jeg er en sohal-kirurg.<br> Jeg er grå, hvid og blå med mørke striber og en flad, oval krop. <br> Jeg kan blive 40 cm lang.<br> Min livret er alger, og jeg bor ved koralrev i Rødehavet og Det Indiske Ocean. <br> Jeg svømmer hurtigt og passer på mit område!",
         lyd: "Lyd/sohallyd.mp3"
     },
@@ -30,7 +30,7 @@ const fisk = [
         id: 4,
         navn: "Pincetfisk",
         udtale:"Pin-cet-fisk",
-        image:"billeder/pincet_boble.svg",
+        image:"Billeder/pincet_boble.svg",
         tekst: "Hej! Jeg er en pincetfisk. <br> Jeg er gul, hvid og sort med en mørk plet ved halen. <br> Jeg har en flad krop og en lang snude og kan blive 22 cm lang. <br> Min livret er små krebsdyr og orme. <br> Jeg bor ved koralrev i Det Indiske Ocean og Stillehavet, hvor jeg svømmer roligt og finder mad i sprækker!",
         lyd: "Lyd/pincetlyd.mp3"
     },
