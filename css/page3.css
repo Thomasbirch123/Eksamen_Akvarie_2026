@@ -390,13 +390,11 @@ button, .button_back {
 
 /* lydikon i boblerne. With og height for storrelse */
 .lydknap {
-    transform: translateX(0px);
     border: none;
     background: transparent;
     padding: 10px;
     touch-action: manipulation;
     transform: translate(-215px, 0px);
-  
 }
 
 .lydknap img {
@@ -406,7 +404,6 @@ button, .button_back {
 }
 
 .pauseknap {
-    transform: translateX(10px);
     border: none;
     background: transparent;
     padding: 10px;
@@ -418,8 +415,7 @@ button, .button_back {
     display: block;
     width: 80px;
     height: 80px;
-    scale: 1.05;
-    
+    scale: 1.05; 
 }
 
 .lydknapper {

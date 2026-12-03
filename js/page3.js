@@ -1,10 +1,14 @@
+
+
+
+
 const fisk = [
     {
         id: 1,
         navn: "Turbo-snegl",
         udtale: "Tur-bo-snegl",
         image: "billeder/boble_fisk_turbosnegl.svg",
-        tekst: "Hej! Jeg er en turbo-snegl. <br> Jeg er brun, grå og grøn med en stribet spiralskal og en blød krop. <br> Jeg bliver 3–7 cm stor. <br> Min livret er alger, og jeg bor på sten i det varme hav. <br> Jeg kan ikke svømme, men kravler langsomt rundt! ㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+        tekst: "Hej! Jeg er en turbo-snegl. <br> Jeg er brun, grå og grøn med en stribet spiralskal og en blød krop. <br> Jeg bliver 3–7 cm stor. <br> Min livret er alger, og jeg bor på sten i det varme hav. <br> Jeg kan ikke svømme, men kravler langsomt rundt! ㅤㅤㅤㅤㅤㅤㅤㅤㅤ", // Usynlige tegn gør tekstboksen lige så stor som de andre.
         lyd: "Lyd/turbolyd.mp3"
     },
 

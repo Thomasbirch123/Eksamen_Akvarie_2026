@@ -18,15 +18,6 @@ window.addEventListener("load", function () {
 
 
 
-// pause og start til knapperne // 
-
-function startLYD() {
-    nemoLyd.play();
-}
-
-function pauseLYD() {
-    nemoLyd.pause();
-}
 
 /* Her finder vi elementerne fra HTML, som vi skal bruge i JavaScript. */
 

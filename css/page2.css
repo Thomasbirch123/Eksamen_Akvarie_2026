@@ -134,6 +134,7 @@ body.ocean {
     z-index: 100;
 }
 
+/* Fiskens placering */
 .fish1 {
     position: absolute;
     top: 20%;
@@ -141,7 +142,7 @@ body.ocean {
     scale: 1.0; /* Juster størrelsen efter behov */
 
      /* animation: swim 12s linear infinite alternate; */
-    animation: swimLeft 12s linear infinite ;
+    animation: swimLeft 14s linear infinite ;
 }
 
 .fish2 {
@@ -150,7 +151,7 @@ body.ocean {
     left: 0;
     scale: 1.5; /* Juster størrelsen efter behov */
      /* animation: swim 12s linear infinite alternate; */
-    animation: swimRight 14s linear infinite ;
+    animation: swimRight 17s linear infinite ;
 
 }
 
@@ -170,7 +171,7 @@ body.ocean {
     left: 0;
     scale: 1.2; /* Juster størrelsen efter behov */
      /* animation: swim 10s linear infinite alternate; */
-    animation: swimLeft 10s linear infinite ;
+    animation: swimLeft 17s linear infinite ;
     z-index: 5;
 
 } 
@@ -356,7 +357,7 @@ button,.button_back {
 /* Fiskens svømmebevægelse */
 @keyframes swimLeft {
     0% {   
-        transform: translateX(calc(1640px));}
+        transform: translateX(1640px);}
     100% {  
         transform: translateX(-600px);}
 }
@@ -367,5 +368,5 @@ button,.button_back {
         transform: translateX(-600px);}
 
     100% {
-        transform: translateX(calc(1640px));}
+        transform: translateX(1640px);}
 }
