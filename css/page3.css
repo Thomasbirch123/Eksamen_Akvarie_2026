@@ -73,17 +73,6 @@ body.ocean {
     z-index: 9999;
 }
 
-
-.fiskefakta_text {
-    position: absolute;
-    top: 5%;
-    right: 47%;
-    scale: 3; /* Juster størrelsen efter behov */
-    z-index: 100;
-    font-family: Barlow, sans-serif;
-    font-weight: bold;
-}
-
 .fiske_udtale {
     font-size: 28px;
     font-weight: 300;
