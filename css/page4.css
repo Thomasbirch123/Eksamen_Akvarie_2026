@@ -1,3 +1,9 @@
+
+
+
+
+/* scene og baggrund */
+
 .scene {
     width: 1440px;
     height: 900px;
@@ -14,7 +20,6 @@
     height: 100vh;
     width: 100%;
     margin: 0;
-
 }
 
 body.ocean {
@@ -33,7 +38,8 @@ body.ocean {
     z-index: -1;
 }
 
-/*miderste sandbund*/
+/* landskab */
+
 .sand1 {
     background: linear-gradient(to bottom, #f4e1c1, #e6c9a8, #d9b08f, #cc9776, #bf7f5d);
     height: 150px;
@@ -41,13 +47,9 @@ body.ocean {
     position: absolute;
     bottom: 0;
     left: -17%;
-  
-
     border-top: 1px solid #bf7f5d;
     border-radius: 50% 50% 0 0;
 }
-
-/*forreste sandbund*/
 
 .sand2 {
     background: linear-gradient(to bottom, #f4e1c1, #e6c9a8, #d9b08f, #cc9776, #bf7f5d);
@@ -56,13 +58,148 @@ body.ocean {
     position: absolute;
     bottom: 0;
     left: -17%;
-    
-
     border-top: 1px solid #bf7f5d;
     border-radius: 50% 50% 0 0;
 }
 
+/* landskab coraller og tang */
 
+.tang_julie {
+    position: absolute;
+    bottom: 0;
+    right: 10%;
+    width: 200px;
+    height: 190px;
+    scale: 1.7;
+}
+
+.tang_julie2 {
+    position: absolute;
+    bottom: 0;
+    right: 10%;
+    width: 600px;
+    height: 270px;
+    scale: 0.8;
+}
+
+.tang_julie3 {
+    position: absolute;
+    bottom: 0;
+    right: 60%;
+    width: 200px;
+    height: 210px;
+    scale: 1.4;
+}
+
+.coral_pink2 {
+    position: absolute;
+    bottom: -5%;
+    right: 77%;
+    width: 100px;
+    height: 280px;
+    scale: 1.2;
+}
+
+.coral_lilleorange1 {
+    position: absolute;
+    bottom: 0;
+    right: 90%;
+    width: 100px;
+    height: 220px;
+    scale: 1.5;
+}
+
+.coral_lilleorange2 {
+    position: absolute;
+    bottom: 0;
+    right: 30%;
+    width: 100px;
+    height: 280px;
+    scale: 0.5;
+}
+
+.coral_lilleorange3 {
+    position: absolute;
+    bottom: 0;
+    right: 37%;
+    width: 100px;
+    height: 270px;
+    scale: 0.8;
+}
+
+.coral_lilleorange4 {
+    position: absolute;
+    bottom: 0;
+    right: 26%;
+    width: 100px;
+    height: 230px;
+    scale: 1.2;
+}
+
+.coral_red1 {
+    position: absolute;
+    bottom: 0;
+    right: 10%;
+    width: 100px;
+    height: 280px;
+    scale: 1.8;
+}
+
+.coral_red2 {
+    position: absolute;
+    bottom: 0;
+    right: 15%;
+    width: 100px;
+    height: 280px;
+    scale: 0.3;
+}
+
+.coral_red3 {
+    position: absolute;
+    bottom: 0;
+    right: 35%;
+    width: 100px;
+    height: 320px;
+    scale: 0.8;
+}
+
+.coral_red4 {
+    position: absolute;
+    bottom: 0;
+    right: 85%;
+    width: 100px;
+    height: 230px;
+    scale: 0.8;
+}
+
+.coral_lilla1 {
+    position: absolute;
+    bottom: 0;
+    right: 25%;
+    width: 100px;
+    height: 280px;
+    scale: 1.2;
+}
+
+.coral_lilla2 {
+    position: absolute;
+    bottom: 0;
+    right: 75%;
+    width: 100px;
+    height: 299px;
+    scale: 1.2;
+}
+
+.coral_lilla3 {
+    position: absolute;
+    bottom: 0;
+    right: 100%;
+    width: 100px;
+    height: 280px;
+    scale: 1.7;
+}
+
+/* knapper og titel */
 
 .button_back {
     position: absolute;
@@ -72,143 +209,13 @@ body.ocean {
     z-index: 9999;
 }
 
-.tang_julie2 {
-    position: absolute;
-    bottom: 0;
-    right: 10%;
-    width: 600px;
-    height: 270px;
-    scale: 0.8; /* Juster størrelsen efter behov */
-    
-    
+/* generelt */
+
+* {
+    box-sizing: border-box;
 }
 
-
-
-.tang_julie {
-    position: absolute;
-    bottom: 0;
-    right: 10%;
-    width: 200px;
-    height: 190px;
-    scale: 1.7; /* Juster størrelsen efter behov */
-   
-    
-}
-.tang_julie3 {
-    position: absolute;
-    bottom: 0;
-    right: 60%;
-    width: 200px;
-    height: 210px;
-    scale: 1.4; /* Juster størrelsen efter behov */
-    
-    
-}
-
-.coral_pink2{
-    position: absolute;
-    bottom: -5%;
-    right: 77%;
-    width: 100px;
-    height: 280px;
-    scale: 1.2; /* Juster størrelsen efter behov */
-}
-
-.coral_lilleorange1 {
-    position: absolute;
-    bottom: 0;
-    right: 90%;
-    width: 100px;
-    height: 220px;
-    scale: 1.5; /* Juster størrelsen efter behov */   
-}
-.coral_lilleorange2 {
-    position: absolute;
-    bottom: 0;
-    right: 30%;
-    width: 100px;
-    height: 280px;
-    scale: 0.5; /* Juster størrelsen efter behov */   
-}
-.coral_lilleorange3 {
-    position: absolute;
-    bottom: 0;
-    right: 37%;
-    width: 100px;
-    height: 270px;
-    scale: 0.8; /* Juster størrelsen efter behov */   
-}
-.coral_lilleorange4 {
-    position: absolute;
-    bottom: 0;
-    right: 26%;
-    width: 100px;
-    height: 230px;
-    scale: 1.2; /* Juster størrelsen efter behov */  
-  
-}
-.coral_red1{
-    position: absolute;
-    bottom: 0;
-    right: 10%;
-    width: 100px;
-    height: 280px;
-    scale: 1.8; /* Juster størrelsen efter behov */
-   
-}
-.coral_red2{
-    position: absolute;
-    bottom: 0;
-    right: 15%;
-    width: 100px;   
-    height: 280px;
-    scale: 0.3; /* Juster størrelsen efter behov */
-}
-.coral_red3{
-    position: absolute;
-    bottom: 0;
-    right: 35%;
-    width: 100px;
-    height: 320px;
-    scale: 0.8; /* Juster størrelsen efter behov */
-}
-
-.coral_red4{
-    position: absolute;
-    bottom: 0;
-    right: 85%;
-    width: 100px;
-    height: 230px;
-    scale: 0.8; /* Juster størrelsen efter behov */
-}
-.coral_lilla1{
-    position: absolute;
-    bottom: 0;
-    right: 25%;
-    width: 100px;
-    height: 280px;
-    scale: 1.2; /* Juster størrelsen efter behov */
-}
-.coral_lilla2{
-    position: absolute;
-    bottom: 0;
-    right: 75%;
-    width: 100px;
-    height: 299px;
-    scale: 1.2; /* Juster størrelsen efter behov */
-   
-}   
-
-.coral_lilla3{
-    position: absolute;
-    bottom: 0;
-    right: 100%;
-    width: 100px;
-    height: 280px;
-    scale: 1.7; /* Juster størrelsen efter behov */
-   
-}
+/* skjult besked */
 
 .besked_skjult {
     position: absolute;
@@ -218,115 +225,109 @@ body.ocean {
     clip-path: inset(50%);
 }
 
-/* Bredde og højde inkluderer kanter og padding. Det gør størrelserne lettere at styre. */
-* {
-  box-sizing: border-box;
-}
+/* vendespil: kortene */
 
-body {
-  margin: 0;
-  font-family: "Barlow", sans-serif;
-  color: #000;
-}
-
-
-/* Bruger også Barlow på knapper */
-button, .button_back {
-  font-family: "Barlow", sans-serif;
-}
-
-
-/* Kortet er en knap, så det kan vendes med mus eller finger */
 .kort {
-  position: relative;
-
-  /* Samme proportioner som fiskeboble-SVG'er */
-  aspect-ratio: 844 / 762;
-
-  
-
-  /* Fjerner knappens almindelige udseende */
-  padding: 0;
-  border: none;
-  background: transparent;
-
-  /* Giver dybde, når kortet drejer */
-  perspective: 1000px;
-
-  cursor: pointer;
+    position: relative;
+    aspect-ratio: 844 / 762;
+    padding: 0;
+    border: none;
+    background: transparent;
+    perspective: 1000px;
+    cursor: pointer;
 }
 
-/* Her drejer begge sider sammen */
 .kort-indhold {
-  position: absolute;
-  inset: 0;
-
-  transform-style: preserve-3d;
-
-  /* Vendingen tager 0,6 sekunder */
-  transition: transform 0.6s ease-in-out;
+    position: absolute;
+    inset: 0;
+    transform-style: preserve-3d;
+    transition: transform 0.6s ease-in-out;
 }
 
-/* JavaScript tilføjer klassen vendt */
 .kort.vendt .kort-indhold {
-  transform: rotateY(180deg);
+    transform: rotateY(180deg);
 }
-
-
-/* Begge sider fylder hele kortet */
 
 .bagside,
 .forside {
-  /* Siderne ligger præcis oven på hinanden */
-  position: absolute;
-  inset: 0;
-
-  display: flex;
-  align-items: center;
-  justify-content: center;
-
-  /* SVG-filerne indeholder allerede boblerne. Derfor skal der ikke være ekstra bobler her. */
-  border: none;
-  background: transparent;
-
-  /* Skjuler den side, der vender væk fra os */
-  backface-visibility: hidden;
-  -webkit-backface-visibility: hidden;
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    background: transparent;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
 }
 
-/* Fiskesiden starter vendt væk */
 .forside {
-  transform: rotateY(180deg);
+    transform: rotateY(180deg);
 }
 
-/* Begge billeder fylder kortet */
 .bagside img,
 .forside img {
-  display: block;
-  width: 120%;
-  height: 120%;
-
-  /* Vis hele billedet uden at strække det */
-  object-fit: contain;
-
-  pointer-events: none;
+    display: block;
+    width: 120%;
+    height: 120%;
+    object-fit: contain;
+    pointer-events: none;
 }
 
+/* vendespil: opsætning og besked */
 
+.vendespil {
+    position: relative;
+    z-index: 10;
+    width: min(82%, 1100px);
+    margin: auto;
+    padding: 30px 0 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    text-align: center;
+}
 
-/* Antal par fundet */
+#besked, #antal-par, #spil-igen {
+    position: static;
+    inset: auto;
+    transform: none;
+    scale: 1;
+    margin: 0;
+}
+
+#besked {
+    font-size: 28px;
+    line-height: 1.4;
+    min-height: 1.4em;
+    margin: 0;
+    scale: 1;
+    transform: none;
+    position: static;
+    font-weight: 700;
+}
+
+#spilleplade {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: clamp(12px, 2vw, 26px);
+    width: 100%;
+    max-width: min(900px, 105vh);
+    margin: auto;
+}
+
+/* antal par fundet og spil igen */
 
 #antal-par {
     padding: 12px 24px;
     border: 3px solid #b5f5ff;
     border-radius: 50px;
-
     background: linear-gradient(
         #edfdff,
         #b6f0fa 55%,
         #71d8ed
     );
-
     color: #0D3B89;
     font-family: 'Barlow', sans-serif;
     font-weight: 700;
@@ -334,75 +335,36 @@ button, .button_back {
     font-size: 28px;
 }
 
+#antal-par {
+    margin-left: 30px;
+    margin-top: -10px;
+}
+
 #spil-igen {
-  padding: 12px 24px;
-
-  border: 3px solid #b5f5ff;
-  border-radius: 50px;
-
-  background: linear-gradient(
-    #edfdff,
-    #b6f0fa 55%,
-    #71d8ed
-  );
-
-  box-shadow:
-    inset 0 0 10px white,
-    0 4px 8px rgba(0, 99, 140, 0.2);
-
-  font-size: clamp(22px, 2.5vw, 34px);
-  color: #0D3B89;
-  font-family: 'Barlow', sans-serif;
-  font-weight: 800;
-  text-transform: uppercase;
+    padding: 12px 24px;
+    border: 3px solid #b5f5ff;
+    border-radius: 50px;
+    background: linear-gradient(
+        #edfdff,
+        #b6f0fa 55%,
+        #71d8ed
+    );
+    box-shadow:
+        inset 0 0 10px white,
+        0 4px 8px rgba(0, 99, 140, 0.2);
+    font-size: clamp(22px, 2.5vw, 34px);
+    color: #0D3B89;
+    font-family: 'Barlow', sans-serif;
+    font-weight: 800;
+    text-transform: uppercase;
 }
 
-.vendespil {
-    position: relative;
-    z-index: 10;
-
-    width: min(82%, 1100px);
-    margin: auto;
-    padding: 30px 0 40px;
-
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 15px;
-
-    text-align: center;
+#spil-igen {
+    margin-left: 26px;
+    margin-top: 16px;
 }
 
-/* Overskrift og besked skal ikke placeres absolut */
-#besked, #antal-par, #spil-igen {
-  position: static;
-  inset: auto;
-  transform: none;
-  scale: 1;
-  margin: 0;
-}
-
-/* Beskeden står separat under overskriften */
-#besked {
-  font-size: 28px;
-  line-height: 1.4;
-  min-height: 1.4em;
-  margin: 0;
-  scale: 1;
-  transform: none;
-  position: static;
-  font-weight: 700;
-}
-
-#spilleplade {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: clamp(12px, 2vw, 26px);
-
-  width: 100%;
-  max-width: min(900px, 105vh);
-  margin: auto;
-}
+/* vinderanimation */
 
 .kort_vundet {
     animation: kort_vundet 0.6s ease-in-out 2;
@@ -420,13 +382,14 @@ button, .button_back {
     }
 }
 
-#antal-par {
-    margin-left: 30px;
-    margin-top: -10px;
+/* valg af font */
+
+body {
+    margin: 0;
+    font-family: "Barlow", sans-serif;
+    color: #000;
 }
 
-#spil-igen {
-    margin-left: 26px;
-    margin-top: 16px;
+button, .button_back {
+    font-family: "Barlow", sans-serif;
 }
-

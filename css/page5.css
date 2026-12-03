@@ -83,7 +83,7 @@ body.ocean {
     position: absolute;
     top: 80%;
     right: 55%;
-    scale: 1; /* Juster størrelsen efter behov */
+    scale: 1; 
     z-index: 9999;
 }
 
@@ -91,7 +91,7 @@ body.ocean {
     position: absolute;
     top: 80.5%;
     right: 35%;
-    scale: 1; /* Juster størrelsen efter behov */
+    scale: 1; 
     z-index: 9999;
     border: none;
     background: transparent;
@@ -101,7 +101,7 @@ body.ocean {
     position: absolute;
     top: 81%;
     right: 45%;
-    scale: 1; /* Juster størrelsen efter behov */
+    scale: 1; 
     z-index: 9999;
     border: none;
     background: transparent;
@@ -117,7 +117,7 @@ button:disabled {
     right: 10%;
     width: 600px;
     height: 270px;
-    scale: 0.8; /* Juster størrelsen efter behov */
+    scale: 0.8; 
     z-index: 0;
     
 }
@@ -128,7 +128,7 @@ button:disabled {
     right: 10%;
     width: 50px;
     height: 100px;
-    scale: 2.0; /* Juster størrelsen efter behov */
+    scale: 2.0; 
     
 }
 
@@ -138,7 +138,7 @@ button:disabled {
     right: 10%;
     width: 200px;
     height: 190px;
-    scale: 1.7; /* Juster størrelsen efter behov */
+    scale: 1.7; 
     z-index: 999; /* Sørg for, at tang er bag snegl */
     
 }
@@ -148,7 +148,7 @@ button:disabled {
     right: 60%;
     width: 200px;
     height: 210px;
-    scale: 1.4; /* Juster størrelsen efter behov */
+    scale: 1.4; 
     
 }
 
@@ -158,7 +158,7 @@ button:disabled {
     right: 77%;
     width: 100px;
     height: 280px;
-    scale: 1.2; /* Juster størrelsen efter behov */
+    scale: 1.2; 
 }
 
 .coral_lilleorange1 {
@@ -167,7 +167,7 @@ button:disabled {
     right: 90%;
     width: 100px;
     height: 220px;
-    scale: 1.5; /* Juster størrelsen efter behov */   
+    scale: 1.5;    
 }
 .coral_lilleorange2 {
     position: absolute;
@@ -175,7 +175,7 @@ button:disabled {
     right: 30%;
     width: 100px;
     height: 280px;
-    scale: 0.5; /* Juster størrelsen efter behov */   
+    scale: 0.5;    
 }
 .coral_lilleorange3 {
     position: absolute;
@@ -183,7 +183,7 @@ button:disabled {
     right: 37%;
     width: 100px;
     height: 270px;
-    scale: 0.8; /* Juster størrelsen efter behov */   
+    scale: 0.8;    
 }
 .coral_lilleorange4 {
     position: absolute;
@@ -191,7 +191,7 @@ button:disabled {
     right: 26%;
     width: 100px;
     height: 230px;
-    scale: 1.2; /* Juster størrelsen efter behov */  
+    scale: 1.2;   
     z-index: 99; 
 }
 .coral_red1{
@@ -200,7 +200,7 @@ button:disabled {
     right: 10%;
     width: 100px;
     height: 280px;
-    scale: 1.8; /* Juster størrelsen efter behov */
+    scale: 1.8; 
     z-index: 999; 
 }
 .coral_red2{
@@ -209,7 +209,7 @@ button:disabled {
     right: 15%;
     width: 100px;   
     height: 280px;
-    scale: 0.3; /* Juster størrelsen efter behov */
+    scale: 0.3; 
 }
 .coral_red3{
     position: absolute;
@@ -217,7 +217,7 @@ button:disabled {
     right: 35%;
     width: 100px;
     height: 320px;
-    scale: 0.8; /* Juster størrelsen efter behov */
+    scale: 0.8; 
 }
 
 .coral_red4{
@@ -226,7 +226,7 @@ button:disabled {
     right: 85%;
     width: 100px;
     height: 230px;
-    scale: 0.8; /* Juster størrelsen efter behov */
+    scale: 0.8; 
 }
 .coral_lilla1{
     position: absolute;
@@ -234,7 +234,7 @@ button:disabled {
     right: 25%;
     width: 100px;
     height: 280px;
-    scale: 1.2; /* Juster størrelsen efter behov */
+    scale: 1.2; 
 }
 .coral_lilla2{
     position: absolute;
@@ -242,7 +242,7 @@ button:disabled {
     right: 75%;
     width: 100px;
     height: 299px;
-    scale: 1.2; /* Juster størrelsen efter behov */
+    scale: 1.2; 
     z-index: 99;
 }   
 
@@ -252,7 +252,7 @@ button:disabled {
     right: 100%;
     width: 100px;
     height: 280px;
-    scale: 1.7; /* Juster størrelsen efter behov */
+    scale: 1.7; 
     z-index: 999; 
 }
 

@@ -1,3 +1,9 @@
+
+
+
+
+/* scene og baggrund */
+
 .scene {
     width: 1440px;
     height: 900px;
@@ -14,7 +20,6 @@
     height: 100vh;
     width: 100%;
     margin: 0;
-
 }
 
 body.ocean {
@@ -33,8 +38,8 @@ body.ocean {
     z-index: -1;
 }
 
+/* landskab */
 
-/*miderste sandbund*/
 .sand1 {
     background: linear-gradient(to bottom, #f4e1c1, #e6c9a8, #d9b08f, #cc9776, #bf7f5d);
     height: 150px;
@@ -42,13 +47,9 @@ body.ocean {
     position: absolute;
     bottom: 0;
     left: -17%;
-  
-
     border-top: 1px solid #bf7f5d;
     border-radius: 50% 50% 0 0;
 }
-
-/*forreste sandbund*/
 
 .sand2 {
     background: linear-gradient(to bottom, #f4e1c1, #e6c9a8, #d9b08f, #cc9776, #bf7f5d);
@@ -57,19 +58,177 @@ body.ocean {
     position: absolute;
     bottom: 0;
     left: -17%;
-    
-
     border-top: 1px solid #bf7f5d;
     border-radius: 50% 50% 0 0;
 }
 
-/* knapper */
+/* landskab coraller og tang */
+
+.snegl_julie {
+    position: absolute;
+    bottom: 0;
+    right: 10%;
+    width: 50px;
+    height: 100px;
+    scale: 2.0;
+}
+
+.tang_julie {
+    position: absolute;
+    bottom: 0;
+    right: 10%;
+    width: 200px;
+    height: 190px;
+    scale: 1.7;
+    z-index: 999;
+}
+
+.tang_julie2 {
+    position: absolute;
+    bottom: 0;
+    right: 10%;
+    width: 600px;
+    height: 270px;
+    scale: 0.8;
+    z-index: 0;
+}
+
+.tang_julie3 {
+    position: absolute;
+    bottom: 0;
+    right: 60%;
+    width: 200px;
+    height: 210px;
+    scale: 1.4;
+}
+
+.coral_pink2 {
+    position: absolute;
+    bottom: -5%;
+    right: 77%;
+    width: 100px;
+    height: 280px;
+    scale: 1.2;
+}
+
+.coral_lilleorange1 {
+    position: absolute;
+    bottom: 0;
+    right: 90%;
+    width: 100px;
+    height: 220px;
+    scale: 1.5;
+}
+
+.coral_lilleorange2 {
+    position: absolute;
+    bottom: 0;
+    right: 30%;
+    width: 100px;
+    height: 280px;
+    scale: 0.5;
+}
+
+.coral_lilleorange3 {
+    position: absolute;
+    bottom: 0;
+    right: 37%;
+    width: 100px;
+    height: 270px;
+    scale: 0.8;
+}
+
+.coral_lilleorange4 {
+    position: absolute;
+    bottom: 0;
+    right: 26%;
+    width: 100px;
+    height: 230px;
+    scale: 1.2;
+    z-index: 99;
+}
+
+.coral_red1 {
+    position: absolute;
+    bottom: 0;
+    right: 10%;
+    width: 100px;
+    height: 280px;
+    scale: 1.8;
+    z-index: 999;
+}
+
+.coral_red2 {
+    position: absolute;
+    bottom: 0;
+    right: 15%;
+    width: 100px;
+    height: 280px;
+    scale: 0.3;
+}
+
+.coral_red3 {
+    position: absolute;
+    bottom: 0;
+    right: 35%;
+    width: 100px;
+    height: 320px;
+    scale: 0.8;
+}
+
+.coral_red4 {
+    position: absolute;
+    bottom: 0;
+    right: 85%;
+    width: 100px;
+    height: 230px;
+    scale: 0.8;
+}
+
+.coral_lilla1 {
+    position: absolute;
+    bottom: 0;
+    right: 25%;
+    width: 100px;
+    height: 280px;
+    scale: 1.2;
+}
+
+.coral_lilla2 {
+    position: absolute;
+    bottom: 0;
+    right: 75%;
+    width: 100px;
+    height: 299px;
+    scale: 1.2;
+    z-index: 99;
+}
+
+.coral_lilla3 {
+    position: absolute;
+    bottom: 0;
+    right: 100%;
+    width: 100px;
+    height: 280px;
+    scale: 1.7;
+    z-index: 999;
+}
+
+/* knapper og titel */
+
+.velkommen {
+    position: absolute;
+    top: 5%;
+    left: 19%;
+    scale: 1;
+    z-index: 999;
+}
 
 .button_back {
     position: absolute;
     top: 81%;
     right: 55%;
-    scale: 1; /* Juster størrelsen efter behov */
+    scale: 1;
     z-index: 9999;
 }
 
@@ -77,7 +236,7 @@ body.ocean {
     position: absolute;
     top: 80.5%;
     right: 35%;
-    scale: 1; /* Juster størrelsen efter behov */
+    scale: 1;
     z-index: 9999;
     border: none;
     background: transparent;
@@ -87,64 +246,56 @@ body.ocean {
     position: absolute;
     top: 81%;
     right: 45%;
-    scale: 1; /* Juster størrelsen efter behov */
+    scale: 1;
     z-index: 9999;
     border: none;
     background: transparent;
 }
 
-/* Fiskens placering */
+/* fiskene der svømmer */
+
 .fish1 {
     position: absolute;
     top: 20%;
     left: 0;
-    scale: 1.0; /* Juster størrelsen efter behov */
-
-     /* animation: swim 12s linear infinite alternate; */
-    animation: swimLeft 14s linear infinite ;
+    scale: 1.0;
+    animation: swimLeft 14s linear infinite;
 }
 
 .fish2 {
     position: absolute;
     top: 50%;
     left: 0;
-    scale: 1.5; /* Juster størrelsen efter behov */
-     /* animation: swim 12s linear infinite alternate; */
-    animation: swimRight 17s linear infinite ;
-
+    scale: 1.5;
+    animation: swimRight 17s linear infinite;
 }
 
 .fish3 {
     position: absolute;
     top: 30%;
     left: 0;
-    scale: 1.5; /* Juster størrelsen efter behov */
-     /* animation: swim 12s linear infinite alternate; */
-    animation: swimRight 12s linear infinite ;
-
+    scale: 1.5;
+    animation: swimRight 12s linear infinite;
 }
 
 .fish4 {
     position: absolute;
     top: 70%;
     left: 0;
-    scale: 1.2; /* Juster størrelsen efter behov */
-     /* animation: swim 10s linear infinite alternate; */
-    animation: swimLeft 17s linear infinite ;
+    scale: 1.2;
+    animation: swimLeft 17s linear infinite;
     z-index: 5;
-
-} 
+}
 
 .fish5 {
     position: absolute;
     top: 20%;
     left: 0;
-    scale: 1.5; /* Juster størrelsen efter behov */
-     /* animation: swim 10s linear infinite alternate; */
-    animation: swimRight 16s linear infinite ;
+    scale: 1.5;
+    animation: swimRight 16s linear infinite;
+}
 
-} 
-
+/* fisken der står stille */
 
 .still_fish {
     position: absolute;
@@ -155,183 +306,32 @@ body.ocean {
     z-index: 999;
 }
 
-.velkommen {
-    position: absolute;
-    top: 5%;
-    left: 19%;
-    scale: 1;
-    z-index: 999;
-}
-
-
-.tang_julie2 {
-    position: absolute;
-    bottom: 0;
-    right: 10%;
-    width: 600px;
-    height: 270px;
-    scale: 0.8; /* Juster størrelsen efter behov */
-    z-index: 0;
-    
-}
-
-.snegl_julie {
-    position: absolute;
-    bottom: 0;
-    right: 10%;
-    width: 50px;
-    height: 100px;
-    scale: 2.0; /* Juster størrelsen efter behov */
-    
-}
-
-.tang_julie {
-    position: absolute;
-    bottom: 0;
-    right: 10%;
-    width: 200px;
-    height: 190px;
-    scale: 1.7; /* Juster størrelsen efter behov */
-    z-index: 999; /* Sørg for, at tang er bag snegl */
-    
-}
-.tang_julie3 {
-    position: absolute;
-    bottom: 0;
-    right: 60%;
-    width: 200px;
-    height: 210px;
-    scale: 1.4; /* Juster størrelsen efter behov */
-    
-}
-
-.coral_pink2{
-    position: absolute;
-    bottom: -5%;
-    right: 77%;
-    width: 100px;
-    height: 280px;
-    scale: 1.2; /* Juster størrelsen efter behov */
-}
-
-.coral_lilleorange1 {
-    position: absolute;
-    bottom: 0;
-    right: 90%;
-    width: 100px;
-    height: 220px;
-    scale: 1.5; /* Juster størrelsen efter behov */   
-}
-.coral_lilleorange2 {
-    position: absolute;
-    bottom: 0;
-    right: 30%;
-    width: 100px;
-    height: 280px;
-    scale: 0.5; /* Juster størrelsen efter behov */   
-}
-.coral_lilleorange3 {
-    position: absolute;
-    bottom: 0;
-    right: 37%;
-    width: 100px;
-    height: 270px;
-    scale: 0.8; /* Juster størrelsen efter behov */   
-}
-.coral_lilleorange4 {
-    position: absolute;
-    bottom: 0;
-    right: 26%;
-    width: 100px;
-    height: 230px;
-    scale: 1.2; /* Juster størrelsen efter behov */  
-    z-index: 99; 
-}
-.coral_red1{
-    position: absolute;
-    bottom: 0;
-    right: 10%;
-    width: 100px;
-    height: 280px;
-    scale: 1.8; /* Juster størrelsen efter behov */
-    z-index: 999; 
-}
-.coral_red2{
-    position: absolute;
-    bottom: 0;
-    right: 15%;
-    width: 100px;   
-    height: 280px;
-    scale: 0.3; /* Juster størrelsen efter behov */
-}
-.coral_red3{
-    position: absolute;
-    bottom: 0;
-    right: 35%;
-    width: 100px;
-    height: 320px;
-    scale: 0.8; /* Juster størrelsen efter behov */
-}
-
-.coral_red4{
-    position: absolute;
-    bottom: 0;
-    right: 85%;
-    width: 100px;
-    height: 230px;
-    scale: 0.8; /* Juster størrelsen efter behov */
-}
-.coral_lilla1{
-    position: absolute;
-    bottom: 0;
-    right: 25%;
-    width: 100px;
-    height: 280px;
-    scale: 1.2; /* Juster størrelsen efter behov */
-}
-.coral_lilla2{
-    position: absolute;
-    bottom: 0;
-    right: 75%;
-    width: 100px;
-    height: 299px;
-    scale: 1.2; /* Juster størrelsen efter behov */
-    z-index: 99;
-}   
-
-.coral_lilla3{
-    position: absolute;
-    bottom: 0;
-    right: 100%;
-    width: 100px;
-    height: 280px;
-    scale: 1.7; /* Juster størrelsen efter behov */
-    z-index: 999; 
-}
+/* valg af font */
 
 body {
-  font-family: "Barlow", sans-serif;
+    font-family: "Barlow", sans-serif;
 }
 
-/* Brug også Barlow på knapper */
-button,.button_back {
-  font-family: Barlow, sans-serif;
+button, .button_back {
+    font-family: Barlow, sans-serif;
 }
 
+/* omfang fiskene skal svømme i */
 
-/* Fiskens svømmebevægelse */
 @keyframes swimLeft {
-    0% {   
-        transform: translateX(1640px);}
-    100% {  
-        transform: translateX(-600px);}
+    0% {
+        transform: translateX(1640px);
+    }
+    100% {
+        transform: translateX(-600px);
+    }
 }
 
-/* Fiskens svømmebevægelse */
 @keyframes swimRight {
     0% {
-        transform: translateX(-600px);}
-
+        transform: translateX(-600px);
+    }
     100% {
-        transform: translateX(1640px);}
+        transform: translateX(1640px);
+    }
 }
