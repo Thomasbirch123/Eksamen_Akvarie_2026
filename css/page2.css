@@ -353,26 +353,19 @@ button,.button_back {
 
 
 
-
-
 /* Fiskens svømmebevægelse */
-
 @keyframes swimLeft {
-    0% {
-        transform: translateX(1620px);
-    }
-
-    100% {
-        transform: translateX(-200px);
-    }
+    0% {   
+        transform: translateX(calc(1640px));}
+    100% {  
+        transform: translateX(-600px);}
 }
 
+/* Fiskens svømmebevægelse */
 @keyframes swimRight {
     0% {
-        transform: translateX(-200px);
-    }
+        transform: translateX(-600px);}
 
     100% {
-        transform: translateX(1620px);
-    }
+        transform: translateX(calc(1640px));}
 }
