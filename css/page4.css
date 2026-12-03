@@ -66,8 +66,8 @@ body.ocean {
 
 .button_back {
     position: absolute;
-    top: 79%;
-    right: 57%;
+    top: 80%;
+    right: 55%;
     scale: 1; /* Juster størrelsen efter behov */
     z-index: 9999;
 }
@@ -458,5 +458,15 @@ button, .button_back {
     100% {
         transform: scale(1);
     }
+}
+
+#antal-par {
+    margin-left: 30px;
+    margin-top: -10px;
+}
+
+#spil-igen {
+    margin-left: 26px;
+    margin-top: 16px;
 }
 

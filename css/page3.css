@@ -67,11 +67,12 @@ body.ocean {
 
 .button_back {
     position: absolute;
-    top: 82%;
-    right: 45%;
+    top: 80%;
+    right: 55%;
     scale: 1; /* Juster størrelsen efter behov */
     z-index: 9999;
 }
+
 
 .fiskefakta_text {
     position: absolute;
@@ -246,7 +247,7 @@ body.ocean {
 
 .turbosnegl_boble {
     position: absolute;
-    top: 29%;
+    top: 27.5%;
     right: -12%;
     scale: 0.2; /* Juster størrelsen efter behov */
     z-index: 9999;
@@ -254,7 +255,7 @@ body.ocean {
 
 .kanariegylte_boble {
     position: absolute;
-    top: 29%;
+    top: 27.5%;
     right: -1%;
     scale: 0.2; /* Juster størrelsen efter behov */
     z-index: 9999;
@@ -262,7 +263,7 @@ body.ocean {
 
 .sohal_kirurg_boble {
     position: absolute;
-    top: 29%;
+    top: 27.5%;
     right: 10%;
     scale: 0.2; /* Juster størrelsen efter behov */
     z-index: 9999;
@@ -270,7 +271,7 @@ body.ocean {
 
 .pincetfisk_boble {
     position: absolute;
-    top: 29%;
+    top: 27.5%;
     right: 21%;
     scale: 0.2; /* Juster størrelsen efter behov */
     z-index: 9999;
@@ -278,7 +279,7 @@ body.ocean {
 
 .rævefjæs_boble {
     position: absolute;
-    top: 29%;
+    top: 27.5%;
     right: 32%;
     scale: 0.2; /* Juster størrelsen efter behov */
     z-index: 9999;
@@ -286,7 +287,7 @@ body.ocean {
 
 .nemo_boble {
     position: absolute;
-    top: 29%;
+    top: 27.5%;
     right: 43%;
     scale: 0.2; /* Juster størrelsen efter behov */
     z-index: 9999;
@@ -294,7 +295,7 @@ body.ocean {
 
 .palet_kirurg_boble {
     position: absolute;
-    top: 29%;
+    top: 27.5%;
     right: 54%;
     scale: 0.2; /* Juster størrelsen efter behov */
     z-index: 9999;

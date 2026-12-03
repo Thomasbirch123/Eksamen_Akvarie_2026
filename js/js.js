@@ -2,7 +2,6 @@
 
 // spil lyden //
 let nemoLyd;
-let lydStartet = false;
 
 function afspilLyd() {
     nemoLyd.play().catch(() => {
@@ -24,6 +23,7 @@ window.addEventListener("load", function () {
 
     afspilLyd();
 });
+
 
 // Stop lyden, når man forlader side 1 // 
 

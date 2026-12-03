@@ -1,20 +1,25 @@
-/* afspil mp3 med nemo speak */
+
+
+// afspil mp3 med nemo speak //
 let nemoLyd;
+
+function afspilLyd() {
+    nemoLyd.play().catch(() => {
+        document.addEventListener("pointerdown", afspilLyd, { once: true });
+    });
+}
 
 window.addEventListener("load", function () {
     nemoLyd = new Audio("Lyd/nemoside2lyd.mp3");
 
-    function afspilLyd() {
-        nemoLyd.play();
-
-        nemoLyd.onended = function () {
-            setTimeout(function () {
-                if (!document.hidden) {
-                    afspilLyd();
-                }
-            }, 7000);
-        };
-    }
+// Vent 7 sek med at spille lyd igen // 
+    nemoLyd.onended = function () {
+        setTimeout(function () {
+            if (!document.hidden) {
+                afspilLyd();
+            }
+        }, 7000);
+    };
 
     afspilLyd();
 });
@@ -27,6 +32,9 @@ window.addEventListener("pagehide", function () {
         nemoLyd.currentTime = 0;
     }
 });
+
+
+// pause og start til knapperne // 
 
 function startLYD() {
     nemoLyd.play();

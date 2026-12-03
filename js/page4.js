@@ -1,3 +1,33 @@
+
+
+
+// afspil mp3 med nemo speak //
+let nemoLyd;
+
+function afspilLyd() {
+    nemoLyd.play().catch(() => {
+        document.addEventListener("pointerdown", afspilLyd, { once: true });
+    });
+}
+
+window.addEventListener("load", function () {
+    nemoLyd = new Audio("Lyd/vendespillyd3.mp3");
+    afspilLyd();
+});
+
+
+
+
+// pause og start til knapperne // 
+
+function startLYD() {
+    nemoLyd.play();
+}
+
+function pauseLYD() {
+    nemoLyd.pause();
+}
+
 /* Her finder vi elementerne fra HTML, som vi skal bruge i JavaScript. */
 
 // Vi samler alle kortene i en liste, så vi kan tilføje klikfunktioner til dem.
